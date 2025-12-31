@@ -1,0 +1,6 @@
+{
+  "name": "TVHeadend EPG Card",
+  "version": "0.1.0",
+  "type": "lovelace",
+  "js": "tvheadend-epg-card.js"
+}
